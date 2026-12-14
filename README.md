@@ -8,8 +8,9 @@ tracking, model registry, serving and monitoring live forecasts.
 The short answer: who asks matters more than what they ask, and a fine-tuned language
 model reads the text no better than plain word counts.
 
-Unofficial. Data: [Swiss Parliament open data web service](https://ws.parl.ch/doc/swagger-ui/index.html)
-(ws.parl.ch). It needs an API key; set it as `PARL_API_KEY`.
+Unofficial. Source: Parlamentsdienste der Bundesversammlung, Bern, via its
+[open data web service](https://ws.parl.ch/doc/swagger-ui/index.html) (ws.parl.ch),
+downloaded on 13 November 2026. It needs an API key; set it as `PARL_API_KEY`.
 
 ## Results
 
