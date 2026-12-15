@@ -25,7 +25,7 @@ from motion_forecast.data import load, update
 from motion_forecast.models import MODEL_NAME, RAW
 
 FORECASTS_PATH = Path("forecasts.csv")
-COLUMNS = ["id", "number", "title", "forecasted", "model_version", "p_accept"]
+COLUMNS = ["id", "number", "forecasted", "model_version", "p_accept"]
 EXPERIMENT = "live-forecast"
 # Older Motionen without an answer will not get one any more (withdrawn, written off).
 OPEN_FOR = pd.Timedelta(days=180)
@@ -49,7 +49,6 @@ def forecast_new(
         {
             "id": todo["id"],
             "number": todo["number"],
-            "title": todo["title"],
             "forecasted": str(today.date()),
             "model_version": version,
             "p_accept": model.predict(todo[RAW]).round(4),
